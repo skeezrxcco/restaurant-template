@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "template_name": "restaurant-template",
+  "content_types": {
+    "hero": {
+      "type": "object",
+      "label": "Hero Section",
+      "fields": {
+        "title": {
+          "type": "string",
+          "label": "Hero Title",
+          "default": "Welcome to Our Restaurant",
+          "required": true
+        },
+        "subtitle": {
+          "type": "string",
+          "label": "Hero Subtitle",
+          "default": "Experience culinary excellence",
+          "required": true
+        },
+        "image": {
+          "type": "image",
+          "label": "Hero Background Image",
+          "default": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200",
+          "required": true
+        }
+      }
+    },
+    "about": {
+      "type": "object",
+      "label": "About Section",
+      "fields": {
+        "title": {
+          "type": "string",
+          "label": "About Title",
+          "default": "About Us",
+          "required": true
+        },
+        "description": {
+          "type": "textarea",
+          "label": "About Description",
+          "default": "We serve the finest cuisine with passion and dedication.",
+          "required": true
+        }
+      }
+    },
+    "menu": {
+      "type": "array",
+      "label": "Menu Items",
+      "item_schema": {
+        "type": "object",
+        "fields": {
+          "id": {
+            "type": "number",
+            "label": "Item ID",
+            "required": true
+          },
+          "name": {
+            "type": "string",
+            "label": "Dish Name",
+            "required": true
+          },
+          "price": {
+            "type": "string",
+            "label": "Price",
+            "required": true
+          },
+          "description": {
+            "type": "textarea",
+            "label": "Description",
+            "required": true
+          },
+          "category": {
+            "type": "select",
+            "label": "Category",
+            "options": ["Appetizer", "Main Course", "Dessert", "Beverage"],
+            "required": true
+          }
+        }
+      }
+    },
+    "contact": {
+      "type": "object",
+      "label": "Contact Information",
+      "fields": {
+        "phone": {
+          "type": "string",
+          "label": "Phone Number",
+          "default": "+1 (555) 123-4567",
+          "required": true
+        },
+        "email": {
+          "type": "email",
+          "label": "Email Address",
+          "default": "info@restaurant.com",
+          "required": true
+        },
+        "address": {
+          "type": "textarea",
+          "label": "Physical Address",
+          "default": "123 Culinary Street, Food City, FC 12345",
+          "required": true
+        },
+        "hours": {
+          "type": "string",
+          "label": "Business Hours",
+          "default": "Mon-Sun: 11:00 AM - 10:00 PM",
+          "required": true
+        }
+      }
+    }
+  }
+}
